@@ -3,14 +3,13 @@
 .hero {
   position: relative;
   background: linear-gradient(95deg, #074bb1 40%, #25a8f5 100%);
-  padding: 100px 8.2%;
+  padding: 150px 8.2% 100px;
   min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  clip-path: polygon(0 0, 100% 0, 100% 59%, 10% 100%, 0 100%, 0% 50%);
   clip-path: polygon(100% 0, 100% 23%, 100% 60%, 0 100%, 0 100%, 0% 60%, 0 0);
-
+  margin-top: 0;
 }
 
 .hero-content {
