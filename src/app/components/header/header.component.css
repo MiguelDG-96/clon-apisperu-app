@@ -98,3 +98,110 @@
   transition: background 0s;
 }
 
+/* Hamburger menu (hidden by default) */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.menu-toggle span {
+  width: 28px;
+  height: 3px;
+  background: #fff;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .header {
+    padding: 10px 5%;
+  }
+
+  .nav-menu-list {
+    gap: 15px;
+  }
+
+  .nav-menu-list a {
+    font-size: 0.9rem;
+  }
+
+  .btn-admin {
+    padding: 12px 24px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background: linear-gradient(135deg, #074bb1 0%, #25a8f5 100%);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    transition: right 0.4s ease;
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .nav-menu-list {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .nav-menu-list a {
+    font-size: 1.2rem;
+  }
+
+  .btn-admin {
+    margin-top: 20px;
+  }
+
+  /* Hamburger animation when active */
+  .menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 10px 4%;
+  }
+
+  .nav-logo img {
+    height: 40px;
+  }
+
+  .nav-menu {
+    width: 85%;
+  }
+
+  .menu-toggle span {
+    width: 24px;
+  }
+}
+

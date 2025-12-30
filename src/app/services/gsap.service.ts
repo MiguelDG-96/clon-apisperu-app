@@ -14,6 +14,23 @@ export class GsapService {
     if (isPlatformBrowser(this.platformId)) {
       gsap.registerPlugin(ScrollTrigger);
       this.isInitialized = true;
+
+      // Configurar ScrollTrigger para trabajar mejor con Lenis
+      ScrollTrigger.config({
+        autoRefreshEvents: 'visibilitychange,DOMContentLoaded,load',
+        ignoreMobileResize: true
+      });
+
+      // Configuración por defecto para todos los ScrollTriggers
+      ScrollTrigger.defaults({
+        markers: false,
+        scroller: window
+      });
+
+      // Exponer ScrollTrigger globalmente para Lenis
+      if (typeof window !== 'undefined') {
+        (window as any).ScrollTrigger = ScrollTrigger;
+      }
     }
   }
 

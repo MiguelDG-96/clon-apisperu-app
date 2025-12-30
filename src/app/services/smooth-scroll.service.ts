@@ -16,15 +16,26 @@ export class SmoothScrollService {
 
     this.ngZone.runOutsideAngular(() => {
       this.lenis = new Lenis({
-        duration: 1.2,
+        duration: 1,
         easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
         orientation: 'vertical',
         gestureOrientation: 'vertical',
         smoothWheel: true,
-        wheelMultiplier: 1,
-        touchMultiplier: 2,
-        infinite: false
+        wheelMultiplier: 0.8,
+        touchMultiplier: 1.5,
+        infinite: false,
+        syncTouch: true,
+        syncTouchLerp: 0.1
       });
+
+      // Integrar Lenis con ScrollTrigger
+      if (typeof window !== 'undefined' && (window as any).ScrollTrigger) {
+        const ScrollTrigger = (window as any).ScrollTrigger;
+
+        this.lenis.on('scroll', () => {
+          ScrollTrigger.update();
+        });
+      }
 
       const raf = (time: number) => {
         this.lenis?.raf(time);

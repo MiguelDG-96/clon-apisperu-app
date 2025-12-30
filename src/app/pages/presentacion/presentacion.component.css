@@ -90,10 +90,82 @@
   max-width: 80%;
   height: auto;
 }
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 80px 5%;
+    min-height: 90vh;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .img-torito {
+    width: 60%;
+  }
+}
+
 @media (max-width: 768px) {
-    .hero-buttons {
-    display: flex;
+  .hero {
     flex-direction: column;
-    gap: 10px;
+    padding: 100px 5% 60px;
+    min-height: auto;
+    clip-path: none;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-content {
+    text-align: center;
+    align-items: center;
+    order: 1;
+  }
+
+  .hero-image {
+    order: 2;
+    width: 100%;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+  }
+
+  .img-torito {
+    width: 70%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 90px 4% 50px;
+  }
+
+  .hero-title {
+    font-size: 1.75rem;
+  }
+
+  .hero-content p {
+    font-size: 0.95rem;
+  }
+
+  .hero-buttons button {
+    padding: 14px 24px;
+    font-size: 0.9rem;
+  }
+
+  .img-torito {
+    width: 80%;
   }
 }

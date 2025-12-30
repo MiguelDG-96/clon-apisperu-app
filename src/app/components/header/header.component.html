@@ -4,17 +4,26 @@
     <div class="nav-logo">
       <img src="img/logo.png" alt="logo" />
     </div>
-    <nav class="nav-menu">
+
+    <!-- Hamburger Menu -->
+    <div class="menu-toggle" [class.active]="menuActive" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="nav-menu" [class.active]="menuActive">
       <ul class="nav-menu-list">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#negocio">Negocio</a></li>
-        <li><a href="#apis">APIs</a></li>
-        <li><a href="#footer">Contacto</a></li>
+        <li><a href="#inicio" (click)="closeMenu()">Inicio</a></li>
+        <li><a href="#negocio" (click)="closeMenu()">Negocio</a></li>
+        <li><a href="#apis" (click)="closeMenu()">APIs</a></li>
+        <li><a href="#precios" (click)="closeMenu()">Precios</a></li>
+        <li><a href="#footer" (click)="closeMenu()">Contacto</a></li>
         <li>
-          <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+          <a href="#" (click)="closeMenu()"><i class="fab fa-facebook"></i> Facebook</a>
         </li>
         <li>
-          <a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="#" (click)="closeMenu()"><i class="fab fa-whatsapp"></i> WhatsApp</a>
         </li>
       </ul>
       <button type="button" class="btn-admin">ADMIN</button>

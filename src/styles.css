@@ -23,32 +23,78 @@ section {
   scroll-margin-top: 80px; /* Ajusta según la altura de tu navbar */
 }
 
-/* Responsive */
+/* Global Responsive Utilities */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive Base */
+@media (max-width: 1200px) {
+  body {
+    font-size: 15px;
+  }
+
+  section {
+    padding: 60px 5% !important;
+  }
+}
+
 @media (max-width: 768px) {
-  .header {
-    flex-direction: column;
-    text-align: center;
+  body {
+    font-size: 14px;
   }
 
-  .nav-menu {
-    flex-direction: column;
-    gap: 10px;
+  section {
+    padding: 50px 4% !important;
+    scroll-margin-top: 70px;
   }
 
-  .hero {
-    flex-direction: column;
-    text-align: center;
-    padding: 120px 5%;
+  h1 {
+    font-size: 2rem !important;
   }
 
-  .hero-buttons {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+  h2 {
+    font-size: 1.75rem !important;
   }
-  .negocio {
-    flex-direction: column;
-    text-align: center;
-    padding: 120px 5%;
+
+  h3 {
+    font-size: 1.5rem !important;
+  }
+
+  h4 {
+    font-size: 1.25rem !important;
+  }
+
+  p {
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+  }
+
+  button {
+    font-size: 0.9rem !important;
+    padding: 12px 20px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 13px;
+  }
+
+  section {
+    padding: 40px 4% !important;
+  }
+
+  h1 {
+    font-size: 1.75rem !important;
+  }
+
+  h2 {
+    font-size: 1.5rem !important;
+  }
+
+  h3 {
+    font-size: 1.25rem !important;
   }
 }
