@@ -1,0 +1,58 @@
+
+/* Banner Negocio */
+.negocio {
+  position: relative;
+  padding: 0% 8.2%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.negocio-content {
+  flex: 1;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  gap: 20px;
+}
+
+.negocio-title {
+  color: #151948;
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.negocio-content p{
+  color:#5E629C;
+}
+
+.negocio-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.img-laptop {
+  width: 80%;
+  max-width: 100%;
+  height: auto;
+}
+
+.negocio-buttons {
+  margin-top: 20px;
+}
+
+.btn-video{
+  background: #EF3546;
+  color: #fff;
+  width: 34%;
+  padding: 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+  font-weight: bold;
+  transition: background 0.3s;
+}

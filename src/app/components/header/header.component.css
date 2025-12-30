@@ -1,0 +1,100 @@
+/* Header */
+.header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: linear-gradient(95deg, #074bb1 40%, #25a8f5 100%);
+  padding: 10px 8.2%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.container-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-logo img {
+  height: 50px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-menu-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-menu-list a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.nav-menu-list a:hover {
+  color: #ffd700;
+}
+
+.nav-menu-list li a {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Espacio entre icono y texto */
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+.nav-menu-list li i {
+  font-size: 18px; /* Tamaño de icono */
+}
+
+.btn-admin {
+  background: transparent;
+  color: #fff;
+  padding: 15px 30px;
+  border: 2px solid #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  position: relative;
+  overflow: hidden; /* Evita que el pseudo-elemento salga del botón */
+  transition: background 0.7s;
+  z-index: 1;
+}
+
+.btn-admin::before {
+  content: "";
+  position: absolute;
+  background: #ef3546;
+  color: #fff;
+  height: 200%;
+  width: 200%;
+  top: 100%;
+  left: 100%;
+  border-radius: 50%;
+  transition: all 0.7s;
+  z-index: -1;
+}
+
+.btn-admin:hover::before {
+  top: -50%;
+  left: -50%;
+}
+
+.btn-admin:active::before {
+  background: #ef3546;
+  color: #fff;
+  transition: background 0s;
+}
+

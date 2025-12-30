@@ -1,1 +1,54 @@
 /* You can add global styles to this file, and also import other style files */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  /* background: linear-gradient(95deg, #074bb1 40%, #25a8f5 100%); */
+  color: #fff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Opcional: Offset para navbar fijo */
+section {
+  scroll-margin-top: 80px; /* Ajusta según la altura de tu navbar */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 5%;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .negocio {
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 5%;
+  }
+}

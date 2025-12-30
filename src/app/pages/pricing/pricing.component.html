@@ -1,0 +1,49 @@
+<section class="pricing-section" id="precios">
+  <div class="pricing-header">
+    <h2>Planes y Precios</h2>
+    <p>Elige el plan perfecto para tus necesidades. Sin sorpresas, sin costos ocultos.</p>
+  </div>
+
+  <div class="pricing-cards">
+    @for (plan of plans; track plan.name) {
+      <div class="pricing-card" [class.highlighted]="plan.highlighted">
+        @if (plan.badge) {
+          <div class="badge">{{ plan.badge }}</div>
+        }
+
+        <div class="card-header">
+          <h3 class="plan-name">{{ plan.name }}</h3>
+          <div class="price-wrapper">
+            <span class="currency">S/</span>
+            <span class="price">{{ plan.price }}</span>
+          </div>
+          <p class="period">{{ plan.period }}</p>
+          <p class="description">{{ plan.description }}</p>
+        </div>
+
+        <div class="card-body">
+          <ul class="features-list">
+            @for (feature of plan.features; track feature) {
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>{{ feature }}</span>
+              </li>
+            }
+          </ul>
+        </div>
+
+        <div class="card-footer">
+          <button
+            type="button"
+            class="pricing-btn"
+            [class.primary]="plan.highlighted"
+            appMagneticButton>
+            {{ plan.buttonText }}
+          </button>
+        </div>
+      </div>
+    }
+  </div>
+</section>
